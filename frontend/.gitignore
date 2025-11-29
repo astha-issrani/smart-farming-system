@@ -1,0 +1,65 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+###############################################
+# FRONTEND IGNORE
+###############################################
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.eslintcache
+frontend/.vite/
+
+###############################################
+# BACKEND IGNORE
+###############################################
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/uploads/
+backend/.env
+backend/.env.local
+
+###############################################
+# FIREBASE & SECRET TOKENS
+###############################################
+__firebase_config
+__initial_auth_token
+__app_id
+
+###############################################
+# ENV & CONFIG FILES
+###############################################
+.env
+*.env
+*.local
+
+###############################################
+# OS / EDITOR / CACHE FILES
+###############################################
+.vscode/
+.history/
+
